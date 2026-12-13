@@ -1,5 +1,4 @@
-#EXTM3U url-tvg="https://lichphatsong.site/schedule/epg.xml"
-#EXTM3U x-tvg-url="https://vnepg.site/epg.xml, https://vnepg.site/epgu.xml" tvg-shift=0 cache=500 deinterlace=1 aspect-ratio=16:9 m3uautoload=1"
+#EXTM3U tvg-url="https://epg.io.vn/epgc.xml"
 
 #EXTINF:-1 tvg-id="vtv1" group-title="Kênh thiết yếu" tvg-logo="https://img-evg1.tv360.vn/image1/2026/09/10/15/1789027955396/02dce36fc3ff_480_270.png",VTV1
 https://vmttv.dpdns.org/tv360/?id=vtv1
