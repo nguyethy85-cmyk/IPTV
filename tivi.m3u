@@ -103,42 +103,45 @@ https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/LIFE_TV/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livevliatmcdw.seenow.vn/live/data8/THETHAO_GOLF_HD/Live_DASHDRM/THETHAO_GOLF_HD.mpd
 
-#EXTINF:-1 tvg-id="thethao247" group-title="SCTV Online",Thể Thao 24/7
-https://tv.vietanhtv.top/sctv/tv.php?id=the-thao-24-7
-#EXTINF:-1 tvg-id="vietnam360" group-title="SCTV Online",Việt Nam 360
-https://tv.vietanhtv.top/sctv/tv.php?id=viet-nam-360
-#EXTINF:-1 tvg-id="phimviet247" group-title="SCTV Online",Phim Việt 24/7
-https://tv.vietanhtv.top/sctv/tv.php?id=man-anh-viet
-#EXTINF:-1 tvg-id="vutruhai" group-title="SCTV Online",Vũ Trụ Hài
-https://tv.vietanhtv.top/sctv/tv.php?id=cuoi-lien-luc-dia
 #EXTINF:-1 tvg-id="sctv1" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/3c/SCTV1.png/revision/latest?cb=20201119113949&path-prefix=vi" group-title="SCTV",SCTV1
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9121ebe293bc46cd89e5d83a78c1a53c:9285615a491a424fb025f9e8d571bcd5
+https://liveatmvng.vtvprime.vn/live/data8/SCTV1/Live_DASHDRM/SCTV1.mpd
 #EXTINF:-1 tvg-id="sctv2" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/64/SCTV2.png/revision/latest?cb=20201119114104&path-prefix=vi" group-title="SCTV",SCTV2
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv2-57c3884d
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 #EXTINF:-1 tvg-id="sctv3" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/4a/SCTV3.png/revision/latest?cb=20210819101244&path-prefix=vi" group-title="SCTV",SCTV3
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e8.endpoint.cdn.sctvonline.vn/channel/sctv3/index.m3u8
 #EXTINF:-1 tvg-id="sctv4" tvg-logo="https://i.imgur.com/qkZhzQq.png" group-title="SCTV",SCTV4
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv4-ae779f7e
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
 #EXTINF:-1 tvg-id="sctv5" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9e/SCTV5_2017.png/revision/latest?cb=20220223141555&path-prefix=vi" group-title="SCTV",SCTV5
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e8.endpoint.cdn.sctvonline.vn/channel/sctv5/index.m3u8
 #EXTINF:-1 tvg-id="sctv6" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/cf/SCTV6_logo_2021.png/revision/latest?cb=20240114042802&path-prefix=vi" group-title="SCTV",SCTV6
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv6-202e4566
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/hls/sctv6/index.m3u8
 #EXTINF:-1 tvg-id="sctv7" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a6/SCTV7_logo_19-01-2023_b%E1%BA%A3n_2.png/revision/latest?cb=20240621035700&path-prefix=vi" group-title="SCTV",SCTV7
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv7-ef7e259a
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/channel/sctv7/index.m3u8
 #EXTINF:-1 tvg-id="sctv8" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9c/SCTV8_2017-2018.png/revision/latest/scale-to-width-down/200?cb=20230630083156&path-prefix=vi" group-title="SCTV",SCTV8
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv8-c12d138b
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/channel/sctv8/index.m3u8
 #EXTINF:-1 tvg-id="sctv9" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/93/SCTV9_logo_b%E1%BA%A3n_2.png/revision/latest/scale-to-width-down/200?cb=20230630084521&path-prefix=vi" group-title="SCTV",SCTV9
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv9-cdd19ab2
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
 #EXTINF:-1 tvg-id="sctv10" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/fb/SCTV10_logo.png/revision/latest/scale-to-width-down/1570?cb=20220223142144&path-prefix=vi" group-title="SCTV",SCTV10
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/channel/sctv10/index.m3u8
 #EXTINF:-1 tvg-id="sctv11" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/d7/SCTV11_logo_2022.png/revision/latest?cb=20220428035154&path-prefix=vi" group-title="SCTV",SCTV11
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv11-1d565c47
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
 #EXTINF:-1 tvg-id="sctv12" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/e3/SCTV12_logo_b%E1%BA%A3n_2.png/revision/latest/scale-to-width-down/200?cb=20230630083649&path-prefix=vi" group-title="SCTV",SCTV12
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv12-b0d6c023
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/channel/sctv12/index.m3u8
 #EXTINF:-1 tvg-id="sctv13" tvg-logo="https://static.wikia.nocookie.net/logos/images/0/0a/SCTV13_logo_2017.png/revision/latest?cb=20210821040109&path-prefix=vi" group-title="SCTV",SCTV13
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv13-67f88fcb
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
 #EXTINF:-1 tvg-id="sctv14" tvg-logo="https://static.wikia.nocookie.net/logos/images/2/21/SCTV14.png/revision/latest?cb=20210820042328&path-prefix=vi" group-title="SCTV",SCTV14
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
 #EXTINF:-1 tvg-id="sctv15" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/92/SCTV15.png/revision/latest?cb=20210820043237&path-prefix=vi" group-title="SCTV",SCTV15
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -146,7 +149,7 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
 #KODIPROP:inputstream.adaptive.license_key=9121ebe293bc46cd89e5d83a78c1a53c:9285615a491a424fb025f9e8d571bcd5
 https://liveatmvng.vtvprime.vn/live/data8/SCTV15HD/Live_DASHDRM/SCTV15HD.mpd
 #EXTINF:-1 tvg-id="sctv16" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/aa/SCTV16.png/revision/latest?cb=20210820043927&path-prefix=vi" group-title="SCTV",SCTV16
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv16-dd1535e8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
 #EXTINF:-1 tvg-id="sctv17" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0a/SCTV17.png/revision/latest/scale-to-width-down/1200?cb=20201011040740" group-title="SCTV",SCTV17
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -154,11 +157,14 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv16-dd1535e8
 #KODIPROP:inputstream.adaptive.license_key=9121ebe293bc46cd89e5d83a78c1a53c:9285615a491a424fb025f9e8d571bcd5
 https://liveatmvng.vtvprime.vn/live/data8/SCTV17/Live_DASHDRM/SCTV17.mpd
 #EXTINF:-1 tvg-id="sctv18" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/dd/SCTV18_logo_2020.png/revision/latest/scale-to-width-down/985?cb=20220223142129&path-prefix=vi" group-title="SCTV",SCTV18
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv18-398b0b4e
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e2.endpoint.cdn.sctvonline.vn/hls/vtc1/index.m3u8
 #EXTINF:-1 tvg-id="sctv19" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/ef/SCTV19.png/revision/latest/scale-to-width-down/1200?cb=20240131141543&path-prefix=vi" group-title="SCTV",SCTV19
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv19-bf00bd02
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e8.endpoint.cdn.sctvonline.vn/channel/sctv19/index.m3u8
 #EXTINF:-1 tvg-id="sctv21" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9f/SCTV21.png/revision/latest/scale-to-width-down/1200?cb=20210821043405&path-prefix=vi" group-title="SCTV",SCTV21
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
+#EXTVLCOPT:http-referer=http://sctvonline.vn/
+https://e1.endpoint.cdn.sctvonline.vn/channel/sctv21/index.m3u8
 #EXTINF:-1 tvg-id="sctv22" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/47/SCTV22.png/revision/latest?cb=20210821043823&path-prefix=vi" group-title="SCTV",SCTV22
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -166,7 +172,7 @@ https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
 #KODIPROP:inputstream.adaptive.license_key=883fe37e69254f0db1a9c8908e5ab56f:8f0762de62f849039420b513068aca40
 https://liveatmvng.vtvprime.vn/live/data8/SCTV22/Live_DASHDRM/SCTV22.mpd
 #EXTINF:-1 tvg-id="sctvhdpth" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/41/SCTV_Phim_T%E1%BB%95ng_h%E1%BB%A3p_logo_19-01-2023.png/revision/latest?cb=20230323081029&path-prefix=vi" group-title="SCTV",SCTV Phim Tổng Hợp
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-phim-tong-hop-e6d2df88
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/master.m3u8
 
 #EXTINF:-1 tvg-id="vietnamtoday" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Vietnam_Today_Logo.png" group-title="VTV",VietNam Today
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vietnamtoday/master-pre.m3u8
@@ -231,10 +237,10 @@ http://pk79.io.vn/thvli/play.php?id=fast_thvl-thieu-nhi
 http://pk79.io.vn/thvli/play.php?id=fast_thvl-chuyen-de
 
 #EXTINF:-1 tvg-id="angiang1" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/bb/ATV1_logo_16.11-16.12.2025.png/revision/latest/scale-to-width-down/1000?cb=20251119124616&path-prefix=vi" group-title="Địa Phương",ATV1 An Giang
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36", "Connection": "keep-alive", "Accept": "*/*", "Accept-Encoding": "gzip, deflate, br, zstd", "sec-ch-ua-platform": "\"Android\"", "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"", "sec-ch-ua-mobile": "?1", "Origin": "https://angiangtv.vn", "Sec-Fetch-Site": "same-site", "Sec-Fetch-Mode": "cors", "Sec-Fetch-Dest": "empty", "Referer": "https://angiangtv.vn/jwplayer/?i=https://angiangtv.vn/wp-content/uploads/2025/06/H3.png&l=rtmp&a=1", "Accept-Language": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6,zh-CN;q=0.5,zh;q=0.4"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
 https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
 #EXTINF:-1 tvg-id="angiang2" tvg-logo="https://static.wikia.nocookie.net/logos/images/2/24/ATV2_logo_09-07-2025.png/revision/latest/scale-to-width-down/1000?cb=20250823043314&path-prefix=vi" group-title="Địa Phương",ATV2 An Giang
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36", "Connection": "keep-alive", "Accept": "*/*", "Accept-Encoding": "gzip, identity;q=1, *;q=0", "sec-ch-ua-platform": "\"Android\"", "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"", "sec-ch-ua-mobile": "?1", "Sec-Fetch-Site": "same-site", "Sec-Fetch-Mode": "no-cors", "Sec-Fetch-Dest": "video", "Referer": "https://angiangtv.vn/jwplayer/?i=https://angiangtv.vn/wp-content/uploads/2025/06/H3.png&l=rtmp4&a=1", "Accept-Language": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6,zh-CN;q=0.5,zh;q=0.4", "Range": "bytes=0-"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
 https://tv.angiangtv.vn/live/kgtv2/kgtv2.m3u8
 #EXTINF:-1 tvg-id="angiang3" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/66/ATV3_logo_07-2025.png/revision/latest/scale-to-width-down/1000?cb=20251018044550&path-prefix=vi" group-title="Địa Phương",ATV3 An Giang
 https://atv3proxy.tdv.dpdns.org/
@@ -324,69 +330,69 @@ https://d1.dhcn.vn/hls/bth_th/720p/index.m3u8
 #EXTINF:-1 tvg-id="tuyenquang" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/66/TTV_Tuy%C3%AAn_Quang.png/revision/latest?cb=20220731123650&path-prefix=vi" group-title="Địa Phương",TTV Tuyên Quang
 https://live.mediatech.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="tv360promo" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png" group-title="Sự Kiện VTVPrime TV360",TV360 PROMO
+#EXTINF:-1 tvg-id="tv360promo" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png" group-title="Sự Kiện TV360",TV360 PROMO
 https://freem3u.xyz/api/live/play.m3u8?vid=9904
-#EXTINF:-1 tvg-id="tv360ls01" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 01
+#EXTINF:-1 tvg-id="tv360ls01" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 01
 https://livestream-evg7.tv360.vn/manifest/livestream-01/master.m3u8
-#EXTINF:-1 tvg-id="tv360ls02" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 02
+#EXTINF:-1 tvg-id="tv360ls02" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 02
 https://livestream-evg7.tv360.vn/manifest/livestream-02/master.m3u8
-#EXTINF:-1 tvg-id="tv360ls03" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 03
+#EXTINF:-1 tvg-id="tv360ls03" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 03
 https://livestream-evg7.tv360.vn/manifest/livestream-03/master.m3u8
-#EXTINF:-1 tvg-id="tv360ls04" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 04
+#EXTINF:-1 tvg-id="tv360ls04" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 04
 https://livestream-evg7.tv360.vn/manifest/livestream-04/master.m3u8
-#EXTINF:-1 tvg-id="tv360ls05" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 05
+#EXTINF:-1 tvg-id="tv360ls05" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 05
 https://livestream-evg7.tv360.vn/manifest/livestream-05/master.m3u8
-#EXTINF:-1 tvg-id="tv360ls06" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện VTVPrime TV360",TV360 Live Stream 06
+#EXTINF:-1 tvg-id="tv360ls06" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 06
 https://livestream-evg7.tv360.vn/manifest/livestream-06/master.m3u8
-#EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
+#EXTINF:-1 tvg-id="tv360plus1" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=47404f622db3536c867b2545581aadb4:9fbdc12cfe74564fd4329baa6a6d1968
 https://vmttv.dpdns.org/tv360/mpd.php?id=2554&cdn=1
-#EXTINF:-1 tvg-id="tv360plus2" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189794311/c4d18ecff9f7_640_360.png", TV360+2
+#EXTINF:-1 tvg-id="tv360plus2" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189794311/c4d18ecff9f7_640_360.png", TV360+2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c17f1b571e985f15817351163763bf64:61951ba946496cbfeede334b54a182f8
 https://vmttv.dpdns.org/tv360/mpd.php?id=1&cdn=2
-#EXTINF:-1 tvg-id="tv360plus3" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189872609/e569653d09d3_640_360.png", TV360+3
+#EXTINF:-1 tvg-id="tv360plus3" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189872609/e569653d09d3_640_360.png", TV360+3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=32025feb5d1f50fc9b9d3a83b1176670:75789b2624c58c07385b5a37682c9efc
 https://vmttv.dpdns.org/tv360/mpd.php?id=148&cdn=2
-#EXTINF:-1 tvg-id="tv360plus4" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189917617/5db9e5a7d0fd_640_360.png", TV360+4
+#EXTINF:-1 tvg-id="tv360plus4" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189917617/5db9e5a7d0fd_640_360.png", TV360+4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6ae18fbe05a596da5c9ea312d3257e2:9e1eda8e6c4405c3751300309eb5822c
 https://vmttv.dpdns.org/tv360/mpd.php?id=2458&cdn=1
-#EXTINF:-1 tvg-id="tv360plus5" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189978632/51f31c767a91_640_360.png", TV360+5
+#EXTINF:-1 tvg-id="tv360plus5" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189978632/51f31c767a91_640_360.png", TV360+5
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=edfa094d8ac55cf98f5867128a926aa7:0e10fa6099105e2e0a7ce1e34e9c0230
 https://vmttv.dpdns.org/tv360/mpd.php?id=9867&cdn=1
-#EXTINF:-1 tvg-id="tv360plus6" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/1727190010448/7463a4b5c14d_640_360.png", TV360+6
+#EXTINF:-1 tvg-id="tv360plus6" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/1727190010448/7463a4b5c14d_640_360.png", TV360+6
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e1389121e18651169badabee05aef5ba:0b65b7091cd1474160e0de4ef106ac5d
 https://vmttv.dpdns.org/tv360/mpd.php?id=9868&cdn=1
-#EXTINF:-1 tvg-id="tv360plus7" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/1727190077791/4922144877f1_640_360.png", TV360+7
+#EXTINF:-1 tvg-id="tv360plus7" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/1727190077791/4922144877f1_640_360.png", TV360+7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=10244b0b86e45b5fa4d8089b24b5f566:b7bf64fad4622ec88e429409c2c9997d
 https://vmttv.dpdns.org/tv360/mpd.php?id=9869&cdn=2
-#EXTINF:-1 tvg-id="tv360plus8" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/172719012995/8df54b2f7576_640_360.png", TV360+8
+#EXTINF:-1 tvg-id="tv360plus8" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/172719012995/8df54b2f7576_640_360.png", TV360+8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=61ad3fc7fc925b7db48270e2b0165669:c397368031e9c215d86412fa0a14a565
 https://vmttv.dpdns.org/tv360/mpd.php?id=9870&cdn=2
-#EXTINF:-1 tvg-id="tv360plus9" group-title="Sự Kiện VTVPrime TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/30/22/1727709197325/1be646ba55c5_640_360.png", TV360+9
+#EXTINF:-1 tvg-id="tv360plus9" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/30/22/1727709197325/1be646ba55c5_640_360.png", TV360+9
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/mpd.php?id=9887&cdn=2
 #EXTINF:-1 tvg-id="tv360plus10" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2025/09/30/16/1759223393533/4ff09f8a4b49_640_360.png", TV360+10
