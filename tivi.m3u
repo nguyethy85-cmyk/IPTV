@@ -209,8 +209,6 @@ http://pk79.io.vn/thvli/play.php?id=thvl1
 http://pk79.io.vn/thvli/play.php?id=thvl2
 #EXTINF:-1 tvg-id="vinhlong3hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/ac/THVL3.png/revision/latest?cb=20220411074507&path-prefix=vi" group-title="THVL",THVL3
 http://pk79.io.vn/thvli/play.php?id=thvl3
-#EXTINF:-1 tvg-id="vinhlong4hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a9/THVL4_logo_2020-nay.png/revision/latest?cb=20220411075529&path-prefix=vi" group-title="THVL",THVL4
-http://pk79.io.vn/thvli/play.php?id=thvl4
 #EXTINF:-1 tvg-id="vinhlong5hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/b2/THVL5_logo_2026_b%E1%BA%A3n_2.png/revision/latest/scale-to-width-down/1000?cb=20260224023722&path-prefix=vi" group-title="THVL",THVL5
 http://pk79.io.vn/thvli/play.php?id=thvl5
 #EXTINF:-1 tvg-id="thvl-fast_phim" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png" group-title="THVL",THVL Phim
@@ -525,10 +523,6 @@ https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 
 #EXTINF:-1 tvg-id="vnptpromo1" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",VNPT PROMO 1
 https://besttv.hainghia.net/scanmytv/television.php?id=339
-#EXTINF:-1 tvg-id="vnptpromo2" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",VNPT PROMO 2
-http://antm.dynu.net:14285/rtp/232.84.3.195:11092
-#EXTINF:-1 tvg-id="vnptpromo3" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",VNPT PROMO 3
-http://antm.dynu.net:14285/rtp/232.84.1.4:7998
 #EXTINF:-1 tvg-id="mytv801" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",MyTV Event 801
 https://besttv.hainghia.net/scanmytv/television.php?id=267
 #EXTINF:-1 tvg-id="mytv802" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",MyTV Event 802
@@ -537,8 +531,6 @@ https://besttv.hainghia.net/scanmytv/television.php?id=349
 https://besttv.hainghia.net/scanmytv/television.php?id=447
 #EXTINF:-1 tvg-id="mytv804" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",MyTV Event 804
 https://besttv.hainghia.net/scanmytv/television.php?id=449
-#EXTINF:-1 tvg-id="mytv805" tvg-logo="https://s935.cdn.mytvnet.vn/vimages/85/52/2c/cd/d8/8f/852cd-pknh0-channel-unkn.png" group-title="MyTV",MyTV Event 805
-http://antm.dynu.net:14285/rtp/232.84.3.50:11752
 
 #EXTINF:-1 tvg-id="afnhd" group-title="Quốc Tế" tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_asian-food-channel_165649221342.png", AFN HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
@@ -575,18 +567,6 @@ https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/bbcearth.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=58b949986ed13294bc01b0f330abc527:23e8c5f2fe202906ac2d6554d9527299
 https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
-#EXTINF:-1 tvg-id="boxhitshd" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/boxhits.png" group-title="Quốc Tế",Box Hits HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13) Chrome/120.0.0.0 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livesct.vtvprime.vn/mean/BOXHIT/manifest.mpd
-#EXTINF:-1 tvg-id="boxmovie1" tvg-logo="https://raw.githubusercontent.com/hieu-TQS/LOGO-IPTV/main/boxm.png" group-title="Quốc Tế",Box Movie 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13) Chrome/120.0.0.0 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livesct.vtvprime.vn/mean/BM1/manifest.mpd
 #EXTINF:-1 tvg-id="bbcworldnewshd" tvg-logo="https://i.imgur.com/ciWNcYn.png" group-title="Quốc Tế",BBC World News HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
